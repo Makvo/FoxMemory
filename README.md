@@ -36,14 +36,6 @@ FoxMemory/
 
 ## 快速构建与部署
 
-### 桌面端（FoxMemory Studio）
-
-打包 macOS 原生 `.app`：
-```bash
-bash desktop/packaging/build_mac_app.sh
-```
-> 若需使用 macOS 微信 4.x 数据库解密导出，请先安装：`brew install sqlcipher zstd`。如需转换 `.wxgf` 私有图片，请安装：`brew install ffmpeg`。
-
 ### macOS 原生客户端
 
 ```bash
