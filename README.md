@@ -10,7 +10,6 @@
 ## 核心特性
 
 - **统一归档格式**：由 FoxMemory Studio 导出标准化的本地 SQLite 归档（`foxmemory.db` / `foxmemory_indexed.db`）、媒体目录 `media/`、`resource-report.jsonl` 与 `sync_manifest.json`，四端无缝读取。
-- **macOS 微信 4.x 直连解密与导出**：Desktop Studio 支持自动检测 `xwechat_files` 账号目录、捕获数据库与图片 V2 密钥、校验并解密数据库与 `.dat` 图片，自动补全联系人头像与表情包，并将结果直出为 FoxMemory 归档。
 - **原生聊天浏览体验**：支持会话列表搜索与排序、群聊发送者备注/昵称与头像显示、引用回复、图片/视频/文件/表情包原生预览、收藏夹及按日期快速查阅。
 - **安全与隐私保护**：内置本地保险库加密（FMX1 / 加密数据库）、可选生物识别与密码锁；所有数据处理均在本地完成。
 - **局域网无线互传**：支持桌面端与 iOS / Android 客户端通过 Wi-Fi 局域网安全同步归档（含 4 位 PIN 校验）。
