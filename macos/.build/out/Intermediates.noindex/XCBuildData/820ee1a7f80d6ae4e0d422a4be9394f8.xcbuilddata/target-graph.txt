@@ -1,0 +1,4 @@
+Target dependency graph (2 targets)
+Target 'AllExcludingTests' in project 'Aggregate'
+➜ Explicit dependency on target 'FoxMemory-product' in project 'FoxMemory'
+Target 'FoxMemory-product' in project 'FoxMemory' (no dependencies)

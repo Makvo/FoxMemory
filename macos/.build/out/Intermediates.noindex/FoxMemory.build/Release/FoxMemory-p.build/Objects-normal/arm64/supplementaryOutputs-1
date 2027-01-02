@@ -1,0 +1,11 @@
+{
+  "/Users/ming/FoxMemory/macos/Sources/FoxMemory/ArchiveIndexer.swift" : {
+    "abi-baseline-json" : "/Users/ming/FoxMemory/macos/.build/out/Intermediates.noindex/FoxMemory.build/Release/FoxMemory-p.build/Objects-normal/arm64/FoxMemory.abi.json",
+    "const-values" : "/Users/ming/FoxMemory/macos/.build/out/Intermediates.noindex/FoxMemory.build/Release/FoxMemory-p.build/Objects-normal/arm64/FoxMemory-primary.swiftconstvalues",
+    "dependencies" : "/Users/ming/FoxMemory/macos/.build/out/Intermediates.noindex/FoxMemory.build/Release/FoxMemory-p.build/Objects-normal/arm64/FoxMemory-primary.d",
+    "diagnostics" : "/Users/ming/FoxMemory/macos/.build/out/Intermediates.noindex/FoxMemory.build/Release/FoxMemory-p.build/Objects-normal/arm64/FoxMemory-primary.dia",
+    "swiftdoc" : "/Users/ming/FoxMemory/macos/.build/out/Intermediates.noindex/FoxMemory.build/Release/FoxMemory-p.build/Objects-normal/arm64/FoxMemory.swiftdoc",
+    "swiftmodule" : "/Users/ming/FoxMemory/macos/.build/out/Intermediates.noindex/FoxMemory.build/Release/FoxMemory-p.build/Objects-normal/arm64/FoxMemory.swiftmodule",
+    "swiftsourceinfo" : "/Users/ming/FoxMemory/macos/.build/out/Intermediates.noindex/FoxMemory.build/Release/FoxMemory-p.build/Objects-normal/arm64/FoxMemory.swiftsourceinfo"
+  }
+}

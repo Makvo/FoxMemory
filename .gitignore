@@ -1,0 +1,58 @@
+# macOS / OS metadata
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# Personal chat archives & sensitive data (NEVER commit)
+*.db
+*.db-wal
+*.db-shm
+*.db.bak_*
+*.sqlite
+*.sqlite3
+*.enc
+*.sql
+resource-report.jsonl
+sync_manifest.json
+media/
+media-extra/
+avatars/
+Export/
+
+# Build & packaging outputs
+build/
+dist/
+*.ipa
+*.apk
+*.aab
+*.dmg
+*.exe
+*.zip
+.venv*/
+__pycache__/
+*.py[cod]
+
+# Xcode user state
+xcuserdata/
+*.xcworkspace/xcuserdata/
+DerivedData/
+
+# Android / Gradle local state
+.gradle/
+.idea/
+local.properties
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+releases/
+
+# Local demo archive & generator scripts (never commit)
+FoxMemory-Demo/
+FoxMemory-Demo.zip
+scripts/make_demo.py
+scripts/fetch_demo_assets.py
+
+# Personal notes & retrospective docs (never commit)
+docs/

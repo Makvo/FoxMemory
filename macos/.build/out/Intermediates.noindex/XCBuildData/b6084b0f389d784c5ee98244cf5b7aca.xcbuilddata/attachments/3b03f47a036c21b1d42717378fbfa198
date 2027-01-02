@@ -1,0 +1,71 @@
+{
+  "" : {
+    "const-values" : "/Users/ming/FoxMemory/macos/.build/out/Intermediates.noindex/FoxMemory.build/Release/FoxMemory-p.build/Objects-normal/arm64/FoxMemory-primary.swiftconstvalues",
+    "dependencies" : "/Users/ming/FoxMemory/macos/.build/out/Intermediates.noindex/FoxMemory.build/Release/FoxMemory-p.build/Objects-normal/arm64/FoxMemory-primary.d",
+    "diagnostics" : "/Users/ming/FoxMemory/macos/.build/out/Intermediates.noindex/FoxMemory.build/Release/FoxMemory-p.build/Objects-normal/arm64/FoxMemory-primary.dia",
+    "emit-module-dependencies" : "/Users/ming/FoxMemory/macos/.build/out/Intermediates.noindex/FoxMemory.build/Release/FoxMemory-p.build/Objects-normal/arm64/FoxMemory-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/ming/FoxMemory/macos/.build/out/Intermediates.noindex/FoxMemory.build/Release/FoxMemory-p.build/Objects-normal/arm64/FoxMemory-primary-emit-module.dia",
+    "pch" : "/Users/ming/FoxMemory/macos/.build/out/Intermediates.noindex/FoxMemory.build/Release/FoxMemory-p.build/Objects-normal/arm64/FoxMemory-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/ming/FoxMemory/macos/.build/out/Intermediates.noindex/FoxMemory.build/Release/FoxMemory-p.build/Objects-normal/arm64/FoxMemory-primary.swiftdeps"
+  },
+  "/Users/ming/FoxMemory/macos/Sources/FoxMemory/ArchiveIndexer.swift" : {
+    "index-unit-output-path" : "/FoxMemory.build/Release/FoxMemory-p.build/Objects-normal/arm64/ArchiveIndexer.o",
+    "llvm-bc" : "/Users/ming/FoxMemory/macos/.build/out/Intermediates.noindex/FoxMemory.build/Release/FoxMemory-p.build/Objects-normal/arm64/ArchiveIndexer.bc",
+    "object" : "/Users/ming/FoxMemory/macos/.build/out/Intermediates.noindex/FoxMemory.build/Release/FoxMemory-p.build/Objects-normal/arm64/ArchiveIndexer.o"
+  },
+  "/Users/ming/FoxMemory/macos/Sources/FoxMemory/ChatDetailView.swift" : {
+    "index-unit-output-path" : "/FoxMemory.build/Release/FoxMemory-p.build/Objects-normal/arm64/ChatDetailView.o",
+    "llvm-bc" : "/Users/ming/FoxMemory/macos/.build/out/Intermediates.noindex/FoxMemory.build/Release/FoxMemory-p.build/Objects-normal/arm64/ChatDetailView.bc",
+    "object" : "/Users/ming/FoxMemory/macos/.build/out/Intermediates.noindex/FoxMemory.build/Release/FoxMemory-p.build/Objects-normal/arm64/ChatDetailView.o"
+  },
+  "/Users/ming/FoxMemory/macos/Sources/FoxMemory/DatabaseManager.swift" : {
+    "index-unit-output-path" : "/FoxMemory.build/Release/FoxMemory-p.build/Objects-normal/arm64/DatabaseManager.o",
+    "llvm-bc" : "/Users/ming/FoxMemory/macos/.build/out/Intermediates.noindex/FoxMemory.build/Release/FoxMemory-p.build/Objects-normal/arm64/DatabaseManager.bc",
+    "object" : "/Users/ming/FoxMemory/macos/.build/out/Intermediates.noindex/FoxMemory.build/Release/FoxMemory-p.build/Objects-normal/arm64/DatabaseManager.o"
+  },
+  "/Users/ming/FoxMemory/macos/Sources/FoxMemory/FoxMemoryApp.swift" : {
+    "index-unit-output-path" : "/FoxMemory.build/Release/FoxMemory-p.build/Objects-normal/arm64/FoxMemoryApp.o",
+    "llvm-bc" : "/Users/ming/FoxMemory/macos/.build/out/Intermediates.noindex/FoxMemory.build/Release/FoxMemory-p.build/Objects-normal/arm64/FoxMemoryApp.bc",
+    "object" : "/Users/ming/FoxMemory/macos/.build/out/Intermediates.noindex/FoxMemory.build/Release/FoxMemory-p.build/Objects-normal/arm64/FoxMemoryApp.o"
+  },
+  "/Users/ming/FoxMemory/macos/Sources/FoxMemory/LanSyncManager.swift" : {
+    "index-unit-output-path" : "/FoxMemory.build/Release/FoxMemory-p.build/Objects-normal/arm64/LanSyncManager.o",
+    "llvm-bc" : "/Users/ming/FoxMemory/macos/.build/out/Intermediates.noindex/FoxMemory.build/Release/FoxMemory-p.build/Objects-normal/arm64/LanSyncManager.bc",
+    "object" : "/Users/ming/FoxMemory/macos/.build/out/Intermediates.noindex/FoxMemory.build/Release/FoxMemory-p.build/Objects-normal/arm64/LanSyncManager.o"
+  },
+  "/Users/ming/FoxMemory/macos/Sources/FoxMemory/MediaSupport.swift" : {
+    "index-unit-output-path" : "/FoxMemory.build/Release/FoxMemory-p.build/Objects-normal/arm64/MediaSupport.o",
+    "llvm-bc" : "/Users/ming/FoxMemory/macos/.build/out/Intermediates.noindex/FoxMemory.build/Release/FoxMemory-p.build/Objects-normal/arm64/MediaSupport.bc",
+    "object" : "/Users/ming/FoxMemory/macos/.build/out/Intermediates.noindex/FoxMemory.build/Release/FoxMemory-p.build/Objects-normal/arm64/MediaSupport.o"
+  },
+  "/Users/ming/FoxMemory/macos/Sources/FoxMemory/MessageParsing.swift" : {
+    "index-unit-output-path" : "/FoxMemory.build/Release/FoxMemory-p.build/Objects-normal/arm64/MessageParsing.o",
+    "llvm-bc" : "/Users/ming/FoxMemory/macos/.build/out/Intermediates.noindex/FoxMemory.build/Release/FoxMemory-p.build/Objects-normal/arm64/MessageParsing.bc",
+    "object" : "/Users/ming/FoxMemory/macos/.build/out/Intermediates.noindex/FoxMemory.build/Release/FoxMemory-p.build/Objects-normal/arm64/MessageParsing.o"
+  },
+  "/Users/ming/FoxMemory/macos/Sources/FoxMemory/Models.swift" : {
+    "index-unit-output-path" : "/FoxMemory.build/Release/FoxMemory-p.build/Objects-normal/arm64/Models.o",
+    "llvm-bc" : "/Users/ming/FoxMemory/macos/.build/out/Intermediates.noindex/FoxMemory.build/Release/FoxMemory-p.build/Objects-normal/arm64/Models.bc",
+    "object" : "/Users/ming/FoxMemory/macos/.build/out/Intermediates.noindex/FoxMemory.build/Release/FoxMemory-p.build/Objects-normal/arm64/Models.o"
+  },
+  "/Users/ming/FoxMemory/macos/Sources/FoxMemory/SettingsAndSecurityViews.swift" : {
+    "index-unit-output-path" : "/FoxMemory.build/Release/FoxMemory-p.build/Objects-normal/arm64/SettingsAndSecurityViews.o",
+    "llvm-bc" : "/Users/ming/FoxMemory/macos/.build/out/Intermediates.noindex/FoxMemory.build/Release/FoxMemory-p.build/Objects-normal/arm64/SettingsAndSecurityViews.bc",
+    "object" : "/Users/ming/FoxMemory/macos/.build/out/Intermediates.noindex/FoxMemory.build/Release/FoxMemory-p.build/Objects-normal/arm64/SettingsAndSecurityViews.o"
+  },
+  "/Users/ming/FoxMemory/macos/Sources/FoxMemory/Theme.swift" : {
+    "index-unit-output-path" : "/FoxMemory.build/Release/FoxMemory-p.build/Objects-normal/arm64/Theme.o",
+    "llvm-bc" : "/Users/ming/FoxMemory/macos/.build/out/Intermediates.noindex/FoxMemory.build/Release/FoxMemory-p.build/Objects-normal/arm64/Theme.bc",
+    "object" : "/Users/ming/FoxMemory/macos/.build/out/Intermediates.noindex/FoxMemory.build/Release/FoxMemory-p.build/Objects-normal/arm64/Theme.o"
+  },
+  "/Users/ming/FoxMemory/macos/Sources/FoxMemory/TimeTravelView.swift" : {
+    "index-unit-output-path" : "/FoxMemory.build/Release/FoxMemory-p.build/Objects-normal/arm64/TimeTravelView.o",
+    "llvm-bc" : "/Users/ming/FoxMemory/macos/.build/out/Intermediates.noindex/FoxMemory.build/Release/FoxMemory-p.build/Objects-normal/arm64/TimeTravelView.bc",
+    "object" : "/Users/ming/FoxMemory/macos/.build/out/Intermediates.noindex/FoxMemory.build/Release/FoxMemory-p.build/Objects-normal/arm64/TimeTravelView.o"
+  },
+  "/Users/ming/FoxMemory/macos/Sources/FoxMemory/VaultManager.swift" : {
+    "index-unit-output-path" : "/FoxMemory.build/Release/FoxMemory-p.build/Objects-normal/arm64/VaultManager.o",
+    "llvm-bc" : "/Users/ming/FoxMemory/macos/.build/out/Intermediates.noindex/FoxMemory.build/Release/FoxMemory-p.build/Objects-normal/arm64/VaultManager.bc",
+    "object" : "/Users/ming/FoxMemory/macos/.build/out/Intermediates.noindex/FoxMemory.build/Release/FoxMemory-p.build/Objects-normal/arm64/VaultManager.o"
+  }
+}

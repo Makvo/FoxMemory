@@ -1,0 +1,339 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000012B00000000000001 /* FoxMemoryApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000012B00000000000001 /* FoxMemoryApp.swift */; };
+		A10000022B00000000000001 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000022B00000000000001 /* Models.swift */; };
+		A10000032B00000000000001 /* DatabaseManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000032B00000000000001 /* DatabaseManager.swift */; };
+		A10000042B00000000000001 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000042B00000000000001 /* ContentView.swift */; };
+		A10000052B00000000000001 /* ChatDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000052B00000000000001 /* ChatDetailView.swift */; };
+		A10000062B00000000000001 /* MediaViewers.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000062B00000000000001 /* MediaViewers.swift */; };
+		A10000102B00000000000001 /* VaultManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000102B00000000000001 /* VaultManager.swift */; };
+		A10000112B00000000000001 /* ArchiveIndexer.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000112B00000000000001 /* ArchiveIndexer.swift */; };
+		A10000122B00000000000001 /* TimeTravelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000122B00000000000001 /* TimeTravelView.swift */; };
+		A10000992B00000000000001 /* MemoryIndexManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000992B00000000000001 /* MemoryIndexManager.swift */; };
+		A10000132B00000000000001 /* LlamaBridge.mm in Sources */ = {isa = PBXBuildFile; fileRef = B10000132B00000000000001 /* LlamaBridge.mm */; };
+		A10000162B00000000000001 /* WhisperBridge.mm in Sources */ = {isa = PBXBuildFile; fileRef = B10000162B00000000000001 /* WhisperBridge.mm */; };
+		A10000152B00000000000001 /* llama.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = B10000152B00000000000001 /* llama.xcframework */; };
+		A10000182B00000000000001 /* whisper.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = B10000182B00000000000001 /* whisper.xcframework */; };
+		A10000072B00000000000001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B10000072B00000000000001 /* Assets.xcassets */; };
+		A10000082B00000000000001 /* libsqlite3.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = B10000092B00000000000001 /* libsqlite3.tbd */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		B10000002B00000000000001 /* FoxMemory.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FoxMemory.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B10000012B00000000000001 /* FoxMemoryApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoxMemoryApp.swift; sourceTree = "<group>"; };
+		B10000022B00000000000001 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		B10000032B00000000000001 /* DatabaseManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DatabaseManager.swift; sourceTree = "<group>"; };
+		B10000042B00000000000001 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		B10000052B00000000000001 /* ChatDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatDetailView.swift; sourceTree = "<group>"; };
+		B10000062B00000000000001 /* MediaViewers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaViewers.swift; sourceTree = "<group>"; };
+		B10000102B00000000000001 /* VaultManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VaultManager.swift; sourceTree = "<group>"; };
+		B10000112B00000000000001 /* ArchiveIndexer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArchiveIndexer.swift; sourceTree = "<group>"; };
+		B10000122B00000000000001 /* TimeTravelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimeTravelView.swift; sourceTree = "<group>"; };
+		B10000992B00000000000001 /* MemoryIndexManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoryIndexManager.swift; sourceTree = "<group>"; };
+		B10000132B00000000000001 /* LlamaBridge.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = LlamaBridge.mm; sourceTree = "<group>"; };
+		B10000142B00000000000001 /* LlamaBridge.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = LlamaBridge.h; sourceTree = "<group>"; };
+		B10000162B00000000000001 /* WhisperBridge.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = WhisperBridge.mm; sourceTree = "<group>"; };
+		B10000172B00000000000001 /* WhisperBridge.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = WhisperBridge.h; sourceTree = "<group>"; };
+		B10000152B00000000000001 /* llama.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = llama.xcframework; path = Frameworks/llama.xcframework; sourceTree = "<group>"; };
+		B10000182B00000000000001 /* whisper.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = whisper.xcframework; path = Frameworks/whisper.xcframework; sourceTree = "<group>"; };
+		B10000072B00000000000001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B10000082B00000000000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B10000092B00000000000001 /* libsqlite3.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libsqlite3.tbd; path = usr/lib/libsqlite3.tbd; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C10000012B00000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000082B00000000000001 /* libsqlite3.tbd in Frameworks */,
+				A10000152B00000000000001 /* llama.xcframework in Frameworks */,
+				A10000182B00000000000001 /* whisper.xcframework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D10000012B00000000000001 = {
+			isa = PBXGroup;
+			children = (
+				D10000022B00000000000001 /* FoxMemory */,
+				D10000032B00000000000001 /* Frameworks */,
+				D10000042B00000000000001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D10000022B00000000000001 /* FoxMemory */ = {
+			isa = PBXGroup;
+			children = (
+				B10000012B00000000000001 /* FoxMemoryApp.swift */,
+				B10000022B00000000000001 /* Models.swift */,
+				B10000032B00000000000001 /* DatabaseManager.swift */,
+				B10000102B00000000000001 /* VaultManager.swift */,
+				B10000112B00000000000001 /* ArchiveIndexer.swift */,
+				B10000122B00000000000001 /* TimeTravelView.swift */,
+				B10000992B00000000000001 /* MemoryIndexManager.swift */,
+				B10000142B00000000000001 /* LlamaBridge.h */,
+				B10000132B00000000000001 /* LlamaBridge.mm */,
+				B10000172B00000000000001 /* WhisperBridge.h */,
+				B10000162B00000000000001 /* WhisperBridge.mm */,
+				B10000042B00000000000001 /* ContentView.swift */,
+				B10000052B00000000000001 /* ChatDetailView.swift */,
+				B10000062B00000000000001 /* MediaViewers.swift */,
+				B10000072B00000000000001 /* Assets.xcassets */,
+				B10000082B00000000000001 /* Info.plist */,
+			);
+			path = FoxMemory;
+			sourceTree = "<group>";
+		};
+		D10000032B00000000000001 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				B10000092B00000000000001 /* libsqlite3.tbd */,
+				B10000152B00000000000001 /* llama.xcframework */,
+				B10000182B00000000000001 /* whisper.xcframework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		D10000042B00000000000001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B10000002B00000000000001 /* FoxMemory.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E10000012B00000000000001 /* FoxMemory */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F10000022B00000000000001 /* Build configuration list for PBXNativeTarget "FoxMemory" */;
+			buildPhases = (
+				C10000022B00000000000001 /* Sources */,
+				C10000012B00000000000001 /* Frameworks */,
+				C10000032B00000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FoxMemory;
+			productName = FoxMemory;
+			productReference = B10000002B00000000000001 /* FoxMemory.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E20000012B00000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = F10000012B00000000000001 /* Build configuration list for PBXProject "FoxMemory" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = zh_CN;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				zh_CN,
+				Base,
+			);
+			mainGroup = D10000012B00000000000001;
+			productRefGroup = D10000042B00000000000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E10000012B00000000000001 /* FoxMemory */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C10000032B00000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000072B00000000000001 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C10000022B00000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000012B00000000000001 /* FoxMemoryApp.swift in Sources */,
+				A10000022B00000000000001 /* Models.swift in Sources */,
+				A10000032B00000000000001 /* DatabaseManager.swift in Sources */,
+				A10000102B00000000000001 /* VaultManager.swift in Sources */,
+				A10000112B00000000000001 /* ArchiveIndexer.swift in Sources */,
+				A10000122B00000000000001 /* TimeTravelView.swift in Sources */,
+				A10000992B00000000000001 /* MemoryIndexManager.swift in Sources */,
+				A10000132B00000000000001 /* LlamaBridge.mm in Sources */,
+				A10000162B00000000000001 /* WhisperBridge.mm in Sources */,
+				A10000042B00000000000001 /* ContentView.swift in Sources */,
+				A10000052B00000000000001 /* ChatDetailView.swift in Sources */,
+				A10000062B00000000000001 /* MediaViewers.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		G10000012B00000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		G10000022B00000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		G10000032B00000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 59;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = FoxMemory/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.3.5;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ming.foxmemory;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/Frameworks",
+				);
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/Frameworks/llama.xcframework/ios-arm64/Headers",
+					"$(PROJECT_DIR)/Frameworks/whisper.xcframework/ios-arm64/Headers",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-lc++",
+					"-framework",
+					Metal,
+					"-framework",
+					Accelerate,
+				);
+				SWIFT_OBJC_BRIDGING_HEADER = FoxMemory/LlamaBridge.h;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		G10000042B00000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 59;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = FoxMemory/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.3.5;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ming.foxmemory;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/Frameworks",
+				);
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/Frameworks/llama.xcframework/ios-arm64/Headers",
+					"$(PROJECT_DIR)/Frameworks/whisper.xcframework/ios-arm64/Headers",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-lc++",
+					"-framework",
+					Metal,
+					"-framework",
+					Accelerate,
+				);
+				SWIFT_OBJC_BRIDGING_HEADER = FoxMemory/LlamaBridge.h;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F10000012B00000000000001 /* Build configuration list for PBXProject "FoxMemory" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				G10000012B00000000000001 /* Debug */,
+				G10000022B00000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F10000022B00000000000001 /* Build configuration list for PBXNativeTarget "FoxMemory" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				G10000032B00000000000001 /* Debug */,
+				G10000042B00000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = E20000012B00000000000001 /* Project object */;
+}
